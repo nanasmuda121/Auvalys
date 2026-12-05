@@ -1,0 +1,26 @@
+.class public final Loz9;
+.super Lnz9;
+.source "r8-map-id-991fac5d3ecb6e2347fc7e8e23260e613fa82f49bbaf130099b4d4dee654f346"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lnz9;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public constructor <init>(Lb0a;)V
+    .locals 0
+
+    .line 5
+    invoke-direct {p0, p1}, Lnz9;-><init>(Lb0a;)V
+
+    return-void
+.end method

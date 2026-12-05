@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="37" android:compileSdkVersionCodename="17" package="com.auvalys.music" platformBuildVersionCode="37" platformBuildVersionName="17">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION"/>
+    <queries>
+        <intent>
+            <action android:name="android.media.action.DISPLAY_AUDIO_EFFECT_CONTROL_PANEL"/>
+        </intent>
+        <package android:name="com.whatsapp"/>
+        <package android:name="com.whatsapp.w4b"/>
+        <package android:name="com.instagram.android"/>
+        <intent>
+            <action android:name="android.support.customtabs.action.CustomTabsService"/>
+        </intent>
+    </queries>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO"/>
+    <uses-permission android:maxSdkVersion="32" android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+    <uses-permission android:maxSdkVersion="28" android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE"/>
+    <uses-feature android:name="android.hardware.microphone" android:required="false"/>
+    <permission android:name="com.auvalys.music.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.auvalys.music.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:dataExtractionRules="@xml/data_extraction_rules" android:enableOnBackInvokedCallback="true" android:extractNativeLibs="true" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:localeConfig="@xml/locales_config" android:name="com.auvalys.music.AuvalysApp" android:networkSecurityConfig="@xml/network_security_config" android:roundIcon="@mipmap/ic_launcher_round" android:supportsRtl="true" android:theme="@style/Theme.Auvalys">
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.auvalys.music.MainActivity" android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:scheme="http"/>
+                <data android:host="music.youtube.com"/>
+                <data android:host="youtube.com"/>
+                <data android:host="www.youtube.com"/>
+                <data android:host="m.youtube.com"/>
+                <data android:host="youtu.be"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="vnd.youtube"/>
+                <data android:scheme="vnd.youtube.launch"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.nfc.action.NDEF_DISCOVERED"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="https"/>
+                <data android:host="music.youtube.com"/>
+                <data android:host="www.youtube.com"/>
+                <data android:host="youtu.be"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="text/plain"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="srv.auvalys.id"/>
+                <data android:pathPrefix="/t/"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="temu" android:scheme="auvalys"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="srv.auvalys.id"/>
+                <data android:pathPrefix="/r/"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="room" android:scheme="auvalys"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="srv.auvalys.id"/>
+                <data android:pathPrefix="/p/"/>
+            </intent-filter>
+        </activity>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher_static" android:label="@string/app_name" android:name="com.auvalys.music.LauncherDefaultStatic" android:roundIcon="@mipmap/ic_launcher_static_round" android:targetActivity="com.auvalys.music.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher_cair" android:label="@string/app_name" android:name="com.auvalys.music.LauncherCair" android:roundIcon="@mipmap/ic_launcher_cair_round" android:targetActivity="com.auvalys.music.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher_mewah" android:label="@string/app_name" android:name="com.auvalys.music.LauncherMewah" android:roundIcon="@mipmap/ic_launcher_mewah_round" android:targetActivity="com.auvalys.music.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher_lavender" android:label="@string/app_name" android:name="com.auvalys.music.LauncherLavender" android:roundIcon="@mipmap/ic_launcher_lavender_round" android:targetActivity="com.auvalys.music.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher_matcha" android:label="@string/app_name" android:name="com.auvalys.music.LauncherMatcha" android:roundIcon="@mipmap/ic_launcher_matcha_round" android:targetActivity="com.auvalys.music.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher_ruby" android:label="@string/app_name" android:name="com.auvalys.music.LauncherRuby" android:roundIcon="@mipmap/ic_launcher_ruby_round" android:targetActivity="com.auvalys.music.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher_kopi" android:label="@string/app_name" android:name="com.auvalys.music.LauncherKopi" android:roundIcon="@mipmap/ic_launcher_kopi_round" android:targetActivity="com.auvalys.music.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher_mono" android:label="@string/app_name" android:name="com.auvalys.music.LauncherMono" android:roundIcon="@mipmap/ic_launcher_mono_round" android:targetActivity="com.auvalys.music.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher_sakura" android:label="@string/app_name" android:name="com.auvalys.music.LauncherSakura" android:roundIcon="@mipmap/ic_launcher_sakura_round" android:targetActivity="com.auvalys.music.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher_aurora" android:label="@string/app_name" android:name="com.auvalys.music.LauncherAurora" android:roundIcon="@mipmap/ic_launcher_aurora_round" android:targetActivity="com.auvalys.music.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher_bintang" android:label="@string/app_name" android:name="com.auvalys.music.LauncherBintang" android:roundIcon="@mipmap/ic_launcher_bintang_round" android:targetActivity="com.auvalys.music.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher_gema" android:label="@string/app_name" android:name="com.auvalys.music.LauncherGema" android:roundIcon="@mipmap/ic_launcher_gema_round" android:targetActivity="com.auvalys.music.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher_neon" android:label="@string/app_name" android:name="com.auvalys.music.LauncherNeon" android:roundIcon="@mipmap/ic_launcher_neon_round" android:targetActivity="com.auvalys.music.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher_piringan" android:label="@string/app_name" android:name="com.auvalys.music.LauncherPiringan" android:roundIcon="@mipmap/ic_launcher_piringan_round" android:targetActivity="com.auvalys.music.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher_senja" android:label="@string/app_name" android:name="com.auvalys.music.LauncherSenja" android:roundIcon="@mipmap/ic_launcher_senja_round" android:targetActivity="com.auvalys.music.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher_ocean" android:label="@string/app_name" android:name="com.auvalys.music.LauncherOcean" android:roundIcon="@mipmap/ic_launcher_ocean_round" android:targetActivity="com.auvalys.music.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher_forest" android:label="@string/app_name" android:name="com.auvalys.music.LauncherForest" android:roundIcon="@mipmap/ic_launcher_forest_round" android:targetActivity="com.auvalys.music.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher_gold" android:label="@string/app_name" android:name="com.auvalys.music.LauncherGold" android:roundIcon="@mipmap/ic_launcher_gold_round" android:targetActivity="com.auvalys.music.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher_glass" android:label="@string/app_name" android:name="com.auvalys.music.LauncherGlass" android:roundIcon="@mipmap/ic_launcher_glass_round" android:targetActivity="com.auvalys.music.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher_night" android:label="@string/app_name" android:name="com.auvalys.music.LauncherNight" android:roundIcon="@mipmap/ic_launcher_night_round" android:targetActivity="com.auvalys.music.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="true" android:exported="true" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:name="com.auvalys.music.LauncherDefault" android:roundIcon="@mipmap/ic_launcher_round" android:targetActivity="com.auvalys.music.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:excludeFromRecents="false" android:exported="false" android:name="com.auvalys.music.feature.about.CrashActivity" android:process=":crash" android:theme="@style/Theme.Auvalys"/>
+        <provider android:authorities="com.auvalys.music.look.files" android:exported="false" android:grantUriPermissions="true" android:name="com.auvalys.music.feature.about.LookFileProvider"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTop" android:name="com.auvalys.music.feature.ambient.AmbientActivity" android:theme="@style/Theme.Auvalys"/>
+        <activity android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTask" android:name="com.auvalys.music.feature.sync.SyncLinkActivity" android:taskAffinity="" android:theme="@style/Theme.Auvalys">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="sync" android:scheme="auvalys"/>
+                <data android:host="sync" android:scheme="zaneva"/>
+                <data android:host="sync" android:scheme="auralys"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="true" android:name="com.auvalys.music.feature.account.auvalys.AuthDoneActivity" android:noHistory="true" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="auth" android:path="/done" android:scheme="auvalys"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleInstance" android:name="com.auvalys.music.feature.lockscreen.LockScreenActivity" android:noHistory="false" android:showWhenLocked="true" android:taskAffinity="com.auvalys.music.lockscreen" android:theme="@style/Theme.Auvalys.LockScreen"/>
+        <provider android:authorities="com.auvalys.music.lyricsshare" android:exported="false" android:grantUriPermissions="true" android:name="com.auvalys.music.feature.lyrics.share.LyricsShareProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/lyrics_share_paths"/>
+        </provider>
+        <service android:exported="true" android:foregroundServiceType="mediaPlayback" android:name="com.auvalys.music.playback.PlaybackService">
+            <intent-filter>
+                <action android:name="androidx.media3.session.MediaLibraryService"/>
+                <action android:name="androidx.media3.session.MediaSessionService"/>
+                <action android:name="android.media.browse.MediaBrowserService"/>
+            </intent-filter>
+        </service>
+        <receiver android:exported="true" android:name="androidx.media3.session.MediaButtonReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.MEDIA_BUTTON"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.auvalys.music.feature.playback.alarm.AlarmReceiver"/>
+        <receiver android:exported="false" android:name="com.auvalys.music.feature.playback.alarm.AlarmBootReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+                <action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="true" android:icon="@drawable/playback_ic_tile_mic" android:label="@string/playback_tile_label" android:name="com.auvalys.music.feature.playback.tile.RecognizeTileService" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE"/>
+            </intent-filter>
+        </service>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="com.auvalys.music.feature.playback.tile.RecognizeTileActivity" android:noHistory="true" android:taskAffinity="" android:theme="@style/Theme.Auvalys.Invisible"/>
+        <service android:exported="false" android:foregroundServiceType="dataSync" android:name="com.auvalys.music.feature.downloads.DownloadService"/>
+        <provider android:authorities="com.auvalys.music.files" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/library_file_paths"/>
+        </provider>
+        <activity android:exported="false" android:label="@string/lyrics_share_video" android:name="com.auvalys.music.feature.lyrics.share.ShareVideoActivity" android:theme="@style/Theme.Auvalys"/>
+        <activity android:exported="false" android:label="@string/poster_title" android:name="com.auvalys.music.feature.poster.PosterActivity" android:theme="@style/Theme.Auvalys" android:windowSoftInputMode="adjustResize"/>
+        <receiver android:exported="false" android:label="@string/widget_label_4x2" android:name="com.auvalys.music.feature.widget.Widget4x2Provider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_info_4x2"/>
+        </receiver>
+        <receiver android:exported="false" android:label="@string/widget_label_2x2" android:name="com.auvalys.music.feature.widget.Widget2x2Provider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_info_2x2"/>
+        </receiver>
+        <receiver android:exported="false" android:label="@string/widget_label_4x1" android:name="com.auvalys.music.feature.widget.Widget4x1Provider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_info_4x1"/>
+        </receiver>
+        <receiver android:enabled="@bool/widget_v31" android:exported="false" android:label="@string/widget_label_2x4" android:name="com.auvalys.music.feature.widget.Widget2x4Provider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_info_2x4"/>
+        </receiver>
+        <receiver android:enabled="@bool/widget_v31" android:exported="false" android:label="@string/widget_label_1x1" android:name="com.auvalys.music.feature.widget.Widget1x1Provider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_info_1x1"/>
+        </receiver>
+        <receiver android:exported="false" android:name="com.auvalys.music.feature.widget.WidgetControlReceiver"/>
+        <receiver android:exported="false" android:name="com.auvalys.music.feature.widget.WidgetBootReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <activity android:excludeFromRecents="true" android:exported="true" android:label="@string/widget_settings_title" android:name="com.auvalys.music.feature.widget.WidgetSettingsActivity" android:taskAffinity="" android:theme="@style/Theme.Auvalys">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/recognition_title" android:launchMode="singleTop" android:name="com.auvalys.music.feature.recognition.RecognitionActivity" android:theme="@style/Theme.Auvalys">
+            <intent-filter>
+                <action android:name="com.auvalys.music.action.RECOGNITION"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <service android:exported="false" android:foregroundServiceType="microphone" android:name="com.auvalys.music.feature.recognition.RecognitionService">
+            <intent-filter>
+                <action android:name="com.auvalys.music.action.RECOGNIZE_BACKGROUND"/>
+            </intent-filter>
+        </service>
+        <service android:exported="false" android:foregroundServiceType="dataSync" android:name="com.auvalys.music.feature.update.UpdateService"/>
+        <service android:exported="true" android:name="com.auvalys.music.feature.update.UpdateCheckJob" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.auvalys.music.feature.update.UpdateInstallReceiver"/>
+        <receiver android:exported="false" android:name="com.auvalys.music.feature.update.UpdateReplacedReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <provider android:authorities="com.auvalys.music.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+        </provider>
+        <service android:enabled="false" android:exported="false" android:name="androidx.camera.core.impl.MetadataHolderService">
+            <meta-data android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER" android:value="androidx.camera.camera2.Camera2Config$DefaultProvider"/>
+        </service>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <provider android:authorities="com.auvalys.music.onnxruntime_telemetry_initializer" android:exported="false" android:initOrder="100" android:name="ai.onnxruntime.TelemetryInitializer"/>
+    </application>
+</manifest>

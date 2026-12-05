@@ -1,0 +1,352 @@
+.class public final synthetic Lyc;
+.super Ljava/lang/Object;
+.source "r8-map-id-991fac5d3ecb6e2347fc7e8e23260e613fa82f49bbaf130099b4d4dee654f346"
+
+# interfaces
+.implements Lm33;
+
+
+# static fields
+.field public static final a:Lyc;
+
+.field private static final descriptor:Ltx7;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 4
+
+    .line 1
+    new-instance v0, Lyc;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lyc;->a:Lyc;
+
+    .line 7
+    .line 8
+    new-instance v1, Ltm6;
+
+    .line 9
+    .line 10
+    const-string v2, "com.auvalys.engine.model.AlbumRef"
+
+    .line 11
+    .line 12
+    const/4 v3, 0x2
+
+    .line 13
+    invoke-direct {v1, v2, v0, v3}, Ltm6;-><init>(Ljava/lang/String;Lm33;I)V
+
+    .line 14
+    .line 15
+    .line 16
+    const-string v0, "title"
+
+    .line 17
+    .line 18
+    const/4 v2, 0x0
+
+    .line 19
+    invoke-virtual {v1, v0, v2}, Ltm6;->l(Ljava/lang/String;Z)V
+
+    .line 20
+    .line 21
+    .line 22
+    const-string v0, "id"
+
+    .line 23
+    .line 24
+    const/4 v2, 0x1
+
+    .line 25
+    invoke-virtual {v1, v0, v2}, Ltm6;->l(Ljava/lang/String;Z)V
+
+    .line 26
+    .line 27
+    .line 28
+    sput-object v1, Lyc;->descriptor:Ltx7;
+
+    .line 29
+    .line 30
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lpt1;)Ljava/lang/Object;
+    .locals 9
+
+    .line 1
+    sget-object p0, Lyc;->descriptor:Ltx7;
+
+    .line 2
+    .line 3
+    invoke-interface {p1, p0}, Lpt1;->s(Ltx7;)Lrf1;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    const/4 v0, 0x1
+
+    .line 8
+    const/4 v1, 0x0
+
+    .line 9
+    const/4 v2, 0x0
+
+    .line 10
+    move v3, v0
+
+    .line 11
+    move v4, v1
+
+    .line 12
+    move-object v5, v2
+
+    .line 13
+    move-object v6, v5
+
+    .line 14
+    :goto_0
+    if-eqz v3, :cond_3
+
+    .line 15
+    .line 16
+    invoke-interface {p1, p0}, Lrf1;->f(Ltx7;)I
+
+    .line 17
+    .line 18
+    .line 19
+    move-result v7
+
+    .line 20
+    const/4 v8, -0x1
+
+    .line 21
+    if-eq v7, v8, :cond_2
+
+    .line 22
+    .line 23
+    if-eqz v7, :cond_1
+
+    .line 24
+    .line 25
+    if-ne v7, v0, :cond_0
+
+    .line 26
+    .line 27
+    sget-object v7, Lnp8;->a:Lnp8;
+
+    .line 28
+    .line 29
+    invoke-interface {p1, p0, v0, v7, v6}, Lrf1;->w(Ltx7;ILw44;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object v6
+
+    .line 33
+    check-cast v6, Ljava/lang/String;
+
+    .line 34
+    .line 35
+    or-int/lit8 v4, v4, 0x2
+
+    .line 36
+    .line 37
+    goto :goto_0
+
+    .line 38
+    :cond_0
+    invoke-static {v7}, Lqi0;->j(I)V
+
+    .line 39
+    .line 40
+    .line 41
+    return-object v2
+
+    .line 42
+    :cond_1
+    invoke-interface {p1, p0, v1}, Lrf1;->j(Ltx7;I)Ljava/lang/String;
+
+    .line 43
+    .line 44
+    .line 45
+    move-result-object v5
+
+    .line 46
+    or-int/lit8 v4, v4, 0x1
+
+    .line 47
+    .line 48
+    goto :goto_0
+
+    .line 49
+    :cond_2
+    move v3, v1
+
+    .line 50
+    goto :goto_0
+
+    .line 51
+    :cond_3
+    invoke-interface {p1, p0}, Lrf1;->m(Ltx7;)V
+
+    .line 52
+    .line 53
+    .line 54
+    new-instance p0, Lad;
+
+    .line 55
+    .line 56
+    invoke-direct {p0, v5, v4, v6}, Lad;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+
+    .line 57
+    .line 58
+    .line 59
+    return-object p0
+.end method
+
+.method public final b(Lep8;Ljava/lang/Object;)V
+    .locals 2
+
+    .line 1
+    check-cast p2, Lad;
+
+    .line 2
+    .line 3
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 4
+    .line 5
+    .line 6
+    sget-object p0, Lyc;->descriptor:Ltx7;
+
+    .line 7
+    .line 8
+    invoke-virtual {p1, p0}, Lep8;->a(Ltx7;)Lep8;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p1
+
+    .line 12
+    iget-object v0, p2, Lad;->a:Ljava/lang/String;
+
+    .line 13
+    .line 14
+    iget-object p2, p2, Lad;->b:Ljava/lang/String;
+
+    .line 15
+    .line 16
+    const/4 v1, 0x0
+
+    .line 17
+    invoke-virtual {p1, p0, v1, v0}, Lep8;->w(Ltx7;ILjava/lang/String;)V
+
+    .line 18
+    .line 19
+    .line 20
+    invoke-virtual {p1, p0}, Lep8;->y(Ltx7;)Z
+
+    .line 21
+    .line 22
+    .line 23
+    move-result v0
+
+    .line 24
+    if-eqz v0, :cond_0
+
+    .line 25
+    .line 26
+    goto :goto_0
+
+    .line 27
+    :cond_0
+    if-eqz p2, :cond_1
+
+    .line 28
+    .line 29
+    :goto_0
+    sget-object v0, Lnp8;->a:Lnp8;
+
+    .line 30
+    .line 31
+    const/4 v1, 0x1
+
+    .line 32
+    invoke-virtual {p1, p0, v1, v0, p2}, Lep8;->r(Ltx7;ILw44;Ljava/lang/Object;)V
+
+    .line 33
+    .line 34
+    .line 35
+    :cond_1
+    invoke-virtual {p1, p0}, Lep8;->x(Ltx7;)V
+
+    .line 36
+    .line 37
+    .line 38
+    return-void
+.end method
+
+.method public final c()[Lw44;
+    .locals 3
+
+    .line 1
+    sget-object p0, Lnp8;->a:Lnp8;
+
+    .line 2
+    .line 3
+    invoke-static {p0}, Ly76;->F(Lw44;)Lw44;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    const/4 v1, 0x2
+
+    .line 8
+    new-array v1, v1, [Lw44;
+
+    .line 9
+    .line 10
+    const/4 v2, 0x0
+
+    .line 11
+    aput-object p0, v1, v2
+
+    .line 12
+    .line 13
+    const/4 p0, 0x1
+
+    .line 14
+    aput-object v0, v1, p0
+
+    .line 15
+    .line 16
+    return-object v1
+.end method
+
+.method public final d()Ltx7;
+    .locals 0
+
+    .line 1
+    sget-object p0, Lyc;->descriptor:Ltx7;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
