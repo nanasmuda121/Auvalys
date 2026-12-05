@@ -20,7 +20,7 @@ Source **Java hasil dekompilasi** (bukan smali) untuk fitur **chord** dan **post
 
 | Direktori | File Java | Keterangan |
 |---|---|---|
-| `chord/` | 24 | UI/state chord: `s38`, `s55`, `r55`, `mu`, `v01`, `k01`, `z11`, dll. |
+| `chord/` | 28 | UI/state chord: `vz0`, `mz0`, `s38`, `s55`, `r55`, `mu`, `v01`, `k01`, `z11`, dll. |
 | `poster/` | 92 | Activity, ViewModel, editor, video/motion-photo pipeline, enhancer, model state. |
 | `shared/` | 3 | `tt3`, `qz0`, `mg7` — dipakai chord dan poster. |
 | `resources/` | — | `chord_strings.txt` (39 string), `poster_strings.txt` (221 string). |
@@ -42,6 +42,10 @@ Source **Java hasil dekompilasi** (bukan smali) untuk fitur **chord** dan **post
 
 `s38` dan `s55` (tampilan chord, versi easy/key C/original, capo, transpos, progress analisis),
 `mu` / `v01` / `k01` (edit nada & toggle), `r55`, `tt3`, `qz0`.
+`vz0` adalah controller/engine lokal (`com.auvalys.engine.chord.ChordAnalysis`) yang berjalan di thread
+`"chord-analysis"`, memakai audio dari cache (`qb8`), menyimpan hasil ke `rb8`/file `chord-decode-*`
+dan folder `chord`. **Tidak ada endpoint web khusus chord** yang ditemukan; parameter DSP-nya ada di
+`x01` (`harmonicDecay`, `harmonics`, `rootWeight`, `bassWeight`, `keySwitch`, dll.).
 
 ## Batasan penting
 
